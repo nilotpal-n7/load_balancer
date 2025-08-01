@@ -1,0 +1,25 @@
+{
+  "listen": ":8443",
+  "protocol": "http",
+  "algorithm": "leastconn",
+  "backends": [
+    "http://127.0.0.1:9001",
+    "http://127.0.0.1:9002",
+    "http://127.0.0.1:9003",
+    "http://127.0.0.1:9004",
+    "http://127.0.0.1:9005",
+    "http://127.0.0.1:9006",
+    "http://127.0.0.1:9007",
+    "http://127.0.0.1:9008",
+    "http://127.0.0.1:9009",
+    "http://127.0.0.1:9010"
+  ],
+  "ssl": {
+    "enabled": false,
+    "mode": "manual",
+    "certFile": "cert.pem",
+    "keyFile": "key.pem",
+    "domain": "localhost",
+    "cacheDir": ".certcache"
+  }
+}
